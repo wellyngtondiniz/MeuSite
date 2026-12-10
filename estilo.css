@@ -1,0 +1,525 @@
+/* ========== RESET E BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4 {
+    color: #1a202c;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: #4a5568;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.secao-cabecalho {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.secao-cabecalho p {
+    font-size: 1.1rem;
+    color: #718096;
+}
+
+/* ========== BOTÕES ========== */
+.btn-principal, .btn-secundario, .btn-destaque, .btn-enviar {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-principal {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-principal:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.btn-secundario {
+    background: transparent;
+    color: #2563eb;
+    border: 2px solid #2563eb;
+}
+
+.btn-secundario:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-destaque {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-destaque:hover {
+    background: #1d4ed8;
+}
+
+.btn-enviar {
+    background: #16a34a;
+    color: white;
+    width: 100%;
+    font-size: 1rem;
+}
+
+.btn-enviar:hover {
+    background: #15803d;
+}
+
+.link-saibamais {
+    color: #2563eb;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.link-saibamais:hover {
+    color: #1d4ed8;
+    transform: translateX(4px);
+}
+
+/* ========== CABEÇALHO ========== */
+.cabecalho {
+    padding: 1.25rem 0;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    z-index: 100;
+}
+
+.cabecalho .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.menu {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.menu a {
+    color: #475569;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #2563eb;
+}
+
+.menu-mobile-btn {
+    display: none;
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* ========== SEÇÃO INÍCIO ========== */
+.inicio {
+    padding: 4rem 0 5rem;
+    overflow: hidden;
+}
+
+.inicio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.inicio-conteudo h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+}
+
+.inicio-conteudo p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #64748b;
+}
+
+.inicio-imagem {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.circulo-decor {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #2563eb20, #16a34a20);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.inicio-imagem img {
+    position: relative;
+    z-index: 1;
+    border-radius: 12px;
+}
+
+/* ========== NÚMEROS ========== */
+.numeros {
+    background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.numeros-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.numero-item h3 {
+    font-size: 2.5rem;
+    color: #2563eb;
+    margin-bottom: 0.5rem;
+}
+
+.numero-item p {
+    font-size: 1rem;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* ========== SOBRE ========== */
+.sobre {
+    padding: 5rem 0;
+}
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.sobre-conteudo h2 {
+    margin-bottom: 1.5rem;
+}
+
+.sobre-conteudo p {
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+}
+
+/* ========== SERVIÇOS ========== */
+.servicos {
+    background: #f8fafc;
+    padding: 5rem 0;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.servico-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.servico-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+    border-color: #2563eb;
+}
+
+.servico-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+/* ========== PROJETOS ========== */
+.projetos {
+    padding: 5rem 0;
+}
+
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.projeto-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.projeto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.projeto-card h3 {
+    padding: 1rem 1.5rem 0.5rem;
+    font-size: 1.15rem;
+}
+
+.projeto-card p {
+    padding: 0 1.5rem 1.5rem;
+    margin-bottom: 0;
+    font-size: 0.95rem;
+}
+
+/* ========== DEPOIMENTOS ========== */
+.depoimentos {
+    background: #f8fafc;
+    padding: 5rem 0;
+}
+
+.depoimentos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.depoimento-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-left: 4px solid #2563eb;
+}
+
+.depoimento-card p {
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    color: #475569;
+}
+
+.depoimento-autor strong {
+    display: block;
+    color: #1e293b;
+    font-size: 1rem;
+}
+
+.depoimento-autor span {
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+/* ========== CONTATO ========== */
+.contato {
+    padding: 5rem 0;
+}
+
+.contato-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+}
+
+.contato-info h3 {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+.contato-info p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.redes-sociais a {
+    padding: 0.5rem 1rem;
+    background: #f1f5f9;
+    border-radius: 6px;
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+.redes-sociais a:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.form-grupo {
+    margin-bottom: 1.25rem;
+}
+
+.form-grupo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.form-grupo input,
+.form-grupo textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.form-grupo input:focus,
+.form-grupo textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ========== RODAPÉ ========== */
+.rodape {
+    background: #1e293b;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.rodape p {
+    color: #cbd5e1;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.rodape strong {
+    color: white;
+}
+
+/* ========== RESPONSIVIDADE ========== */
+@media (max-width: 968px) {
+    .menu {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.5rem;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+        display: none;
+    }
+
+    .menu.aberto {
+        display: flex;
+    }
+
+    .menu-mobile-btn {
+        display: block;
+    }
+
+    .inicio-grid,
+    .sobre-grid,
+    .contato-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .inicio-conteudo h1 {
+        font-size: 2rem;
+    }
+
+    .numeros-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .servicos-grid,
+    .projetos-grid,
+    .depoimentos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .numeros-grid,
+    .servicos-grid,
+    .projetos-grid,
+    .depoimentos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .inicio-conteudo h1 {
+        font-size: 1.75rem;
+    }
+}
+/* ========== IMAGEM - SOBRE MIM ========== */
+.sobre-imagem img {
+    width: 400px;   /* ← altera a largura aqui */
+    height: 450px;  /* ← altera a altura aqui */
+    object-fit: cover; /* ← corta a imagem bonito sem distorcer */
+}
